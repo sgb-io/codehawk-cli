@@ -1,7 +1,7 @@
 {
   "name": "codehawk-cli",
-  "version": "10.1.0",
-  "description": "Static analysis tool for JavaScript projects",
+  "version": "10.1.1",
+  "description": "Deprecated in favour of FTA (https://ftaproject.dev). Static analysis tool for JavaScript projects",
   "scripts": {
     "build:watch": "tsc --watch",
     "build": "tsc",
